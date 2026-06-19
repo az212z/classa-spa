@@ -47,3 +47,10 @@ python3 -m http.server 8000
 npm i -D @playwright/test && npx playwright install
 npx playwright test
 ```
+
+---
+## 🚀 النشر والاختبار
+- **الرابط:** https://az212z.github.io/classa-spa/ · **المستودع:** https://github.com/az212z/classa-spa
+- **Playwright:** ✅ status 200، صفر أخطاء console، أزرار اتصال/خريطة/واتساب، نموذج تفاعلي، قائمة جوال ملء الشاشة (390/390)، لا تمرير أفقي، صفر صور مكسورة.
+- **Lighthouse:** الأداء 80 · الوصولية 92 · أفضل الممارسات 100 · SEO 100
+- **التقييم (قوقل):** 4.9 (249) · **المدينة:** الدمام · **Backend:** غير مربوط (واتساب + localStorage) · **الصور:** حقيقية من خرائط قوقل (التُقطت برابط المكان المباشر، مُنقّاة).
