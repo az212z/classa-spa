@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Class A Spa">
+  <rect width="64" height="64" rx="16" fill="#5C6B57"/>
+  <path d="M32 14c-7 6-11 12-11 19a11 11 0 0 0 22 0c0-7-4-13-11-19z" fill="none" stroke="#E9E3D6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 24v22" stroke="#C98B6B" stroke-width="3" stroke-linecap="round"/>
+</svg>
